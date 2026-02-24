@@ -1,0 +1,8 @@
+To deploy this, you would use the kube-prometheus-stack. To get the "Business" view, you need a dashboard that maps usage to cost.
+
+The Logic:
+
+Prometheus Query for Cost (using Kubecost or custom metrics):
+sum(node_total_hourly_cost) / sum(kube_node_status_capacity_cpu_cores)
+
+Grafana Dashboard Requirement: Link your Prometheus datasource and import Dashboard ID: 13396 (Kubecost) for a quick start.
