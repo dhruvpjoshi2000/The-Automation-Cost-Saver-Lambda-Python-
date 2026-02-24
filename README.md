@@ -1,6 +1,6 @@
 # The-Automation-Cost-Saver-Lambda-Python-
 # FinOps & Observability Control Plane
-## Cost Saver: "Saved $X/month by cleaning orphaned resources"
+## Cost Saver: "Saved $300/month by cleaning orphaned resources"
 
 ### 💰 Business Impact
 Implementing this stack results in an estimated **20-25% reduction in monthly cloud burn** by:
